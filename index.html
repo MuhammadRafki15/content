@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Blog - Personal Blogger Website</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1><i class="fas fa-pen-nib"></i> MyBlog</h1>
+                </div>
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li><a href="#home" class="nav-link active">Home</a></li>
+                        <li><a href="#posts" class="nav-link">Posts</a></li>
+                        <li><a href="#categories" class="nav-link">Categories</a></li>
+                        <li><a href="#about" class="nav-link">About</a></li>
+                        <li><a href="#contact" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="header-actions">
+                    <button class="search-btn"><i class="fas fa-search"></i></button>
+                    <button class="theme-toggle"><i class="fas fa-moon"></i></button>
+                    <button class="mobile-menu-toggle"><i class="fas fa-bars"></i></button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Welcome to My Blog</h2>
+                <p>Discover amazing stories, tutorials, and insights about technology, lifestyle, and more.</p>
+                <button class="cta-btn">Start Reading</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search Modal -->
+    <div class="search-modal" id="searchModal">
+        <div class="search-modal-content">
+            <div class="search-header">
+                <input type="text" id="searchInput" placeholder="Search articles..." autocomplete="off">
+                <button class="search-close"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="search-results" id="searchResults"></div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main">
+        <div class="container">
+            <div class="main-content">
+                <!-- Blog Posts Section -->
+                <section class="blog-posts" id="posts">
+                    <h2 class="section-title">Latest Posts</h2>
+                    
+                    <!-- Featured Post -->
+                    <article class="featured-post">
+                        <div class="post-image">
+                            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800&h=400&fit=crop" alt="Featured Post">
+                            <div class="post-category">Technology</div>
+                        </div>
+                        <div class="post-content">
+                            <h3><a href="#" class="post-title">The Future of Web Development: Trends to Watch in 2024</a></h3>
+                            <p class="post-excerpt">Explore the latest trends in web development including AI integration, serverless architecture, and progressive web apps that are shaping the future of digital experiences.</p>
+                            <div class="post-meta">
+                                <div class="author-info">
+                                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=40&h=40&fit=crop&crop=face" alt="Author" class="author-avatar">
+                                    <span class="author-name">John Doe</span>
+                                </div>
+                                <span class="post-date">December 15, 2024</span>
+                                <span class="read-time">5 min read</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Regular Posts -->
+                    <div class="posts-grid">
+                        <article class="post-card">
+                            <div class="post-image">
+                                <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=400&h=250&fit=crop" alt="Post">
+                                <div class="post-category">Lifestyle</div>
+                            </div>
+                            <div class="post-content">
+                                <h3><a href="#" class="post-title">10 Tips for Better Work-Life Balance</a></h3>
+                                <p class="post-excerpt">Discover practical strategies to maintain a healthy balance between your professional and personal life.</p>
+                                <div class="post-meta">
+                                    <div class="author-info">
+                                        <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=40&h=40&fit=crop&crop=face" alt="Author" class="author-avatar">
+                                        <span class="author-name">Jane Smith</span>
+                                    </div>
+                                    <span class="post-date">December 12, 2024</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="post-card">
+                            <div class="post-image">
+                                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=250&fit=crop" alt="Post">
+                                <div class="post-category">Business</div>
+                            </div>
+                            <div class="post-content">
+                                <h3><a href="#" class="post-title">Building a Successful Startup: Lessons Learned</a></h3>
+                                <p class="post-excerpt">Key insights and strategies from successful entrepreneurs who built thriving businesses from scratch.</p>
+                                <div class="post-meta">
+                                    <div class="author-info">
+                                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=40&h=40&fit=crop&crop=face" alt="Author" class="author-avatar">
+                                        <span class="author-name">Mike Johnson</span>
+                                    </div>
+                                    <span class="post-date">December 10, 2024</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="post-card">
+                            <div class="post-image">
+                                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=400&h=250&fit=crop" alt="Post">
+                                <div class="post-category">Tutorial</div>
+                            </div>
+                            <div class="post-content">
+                                <h3><a href="#" class="post-title">Complete Guide to Modern CSS Grid Layout</a></h3>
+                                <p class="post-excerpt">Master CSS Grid with this comprehensive tutorial covering all the essential properties and techniques.</p>
+                                <div class="post-meta">
+                                    <div class="author-info">
+                                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=40&h=40&fit=crop&crop=face" alt="Author" class="author-avatar">
+                                        <span class="author-name">John Doe</span>
+                                    </div>
+                                    <span class="post-date">December 8, 2024</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="post-card">
+                            <div class="post-image">
+                                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=250&fit=crop" alt="Post">
+                                <div class="post-category">Health</div>
+                            </div>
+                            <div class="post-content">
+                                <h3><a href="#" class="post-title">The Science of Productivity: What Research Tells Us</a></h3>
+                                <p class="post-excerpt">Evidence-based strategies to boost your productivity and achieve your goals more effectively.</p>
+                                <div class="post-meta">
+                                    <div class="author-info">
+                                        <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=40&h=40&fit=crop&crop=face" alt="Author" class="author-avatar">
+                                        <span class="author-name">Jane Smith</span>
+                                    </div>
+                                    <span class="post-date">December 5, 2024</span>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Load More Button -->
+                    <div class="load-more-container">
+                        <button class="load-more-btn">Load More Posts</button>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <!-- About Widget -->
+                <div class="widget about-widget">
+                    <h3 class="widget-title">About Me</h3>
+                    <div class="about-content">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face" alt="About Me" class="about-avatar">
+                        <p>Hi! I'm a passionate blogger sharing insights about technology, lifestyle, and everything in between. Welcome to my digital space!</p>
+                        <div class="social-links">
+                            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Categories Widget -->
+                <div class="widget categories-widget" id="categories">
+                    <h3 class="widget-title">Categories</h3>
+                    <ul class="categories-list">
+                        <li><a href="#" class="category-link">Technology <span class="post-count">8</span></a></li>
+                        <li><a href="#" class="category-link">Lifestyle <span class="post-count">6</span></a></li>
+                        <li><a href="#" class="category-link">Business <span class="post-count">4</span></a></li>
+                        <li><a href="#" class="category-link">Tutorial <span class="post-count">12</span></a></li>
+                        <li><a href="#" class="category-link">Health <span class="post-count">3</span></a></li>
+                        <li><a href="#" class="category-link">Travel <span class="post-count">5</span></a></li>
+                    </ul>
+                </div>
+
+                <!-- Popular Posts Widget -->
+                <div class="widget popular-posts-widget">
+                    <h3 class="widget-title">Popular Posts</h3>
+                    <div class="popular-posts">
+                        <article class="popular-post">
+                            <div class="popular-post-image">
+                                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=80&h=60&fit=crop" alt="Popular Post">
+                            </div>
+                            <div class="popular-post-content">
+                                <h4><a href="#">The Future of Web Development</a></h4>
+                                <span class="popular-post-date">Dec 15, 2024</span>
+                            </div>
+                        </article>
+                        <article class="popular-post">
+                            <div class="popular-post-image">
+                                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=80&h=60&fit=crop" alt="Popular Post">
+                            </div>
+                            <div class="popular-post-content">
+                                <h4><a href="#">CSS Grid Layout Guide</a></h4>
+                                <span class="popular-post-date">Dec 8, 2024</span>
+                            </div>
+                        </article>
+                        <article class="popular-post">
+                            <div class="popular-post-image">
+                                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=80&h=60&fit=crop" alt="Popular Post">
+                            </div>
+                            <div class="popular-post-content">
+                                <h4><a href="#">Science of Productivity</a></h4>
+                                <span class="popular-post-date">Dec 5, 2024</span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Newsletter Widget -->
+                <div class="widget newsletter-widget">
+                    <h3 class="widget-title">Subscribe to Newsletter</h3>
+                    <p>Get the latest posts delivered right to your inbox.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>MyBlog</h3>
+                    <p>A place where stories come to life and ideas find their voice. Join our community of readers and writers.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#posts">Posts</a></li>
+                        <li><a href="#categories">Categories</a></li>
+                        <li><a href="#about">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="#">Technology</a></li>
+                        <li><a href="#">Lifestyle</a></li>
+                        <li><a href="#">Business</a></li>
+                        <li><a href="#">Tutorial</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-envelope"></i> hello@myblog.com</p>
+                        <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Jakarta, Indonesia</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2024 MyBlog. All rights reserved.</p>
+                    <div class="footer-links">
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                        <a href="#">Cookies</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
